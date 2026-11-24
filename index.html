@@ -1021,7 +1021,7 @@ async function fetchSheetData(){
     // Tampa — array pattern kept for easy overlap in future transitions. Add older gids here
     // when a cycle rolls over and you want remaining posts visible for a while.
     const TPA_URLS=[
-      'https://docs.google.com/spreadsheets/d/e/2PACX-1vRjMOu9EcXPOjABUkr0k_eCPf43miaF6qMqe6M8mBq3HMADBtH8VzyfkLIpRvGCtijDv2qswLVXYD3M/pub?gid=3301864&single=true&output=csv', // 11/21 Tampa Calendar
+      'https://docs.google.com/spreadsheets/d/e/2PACX-1vRjMOu9EcXPOjABUkr0k_eCPf43miaF6qMqe6M8mBq3HMADBtH8VzyfkLIpRvGCtijDv2qswLVXYD3M/pub?gid=1113120354&single=true&output=csv', // 1/9 Tampa Calendar
     ];
     // TikTok — Lindy's tab in the Orlando workbook
     const TT_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vRjMOu9EcXPOjABUkr0k_eCPf43miaF6qMqe6M8mBq3HMADBtH8VzyfkLIpRvGCtijDv2qswLVXYD3M/pub?gid=2092437778&single=true&output=csv';
@@ -2036,10 +2036,11 @@ function renderCal(){
     {l:'Week 3',s:new Date(2026,10,29),e:new Date(2026,11,5)},
     {l:'Event Week',s:new Date(2026,11,6),e:new Date(2026,11,12)},
   ]:city==='tampa'?[
-    {l:'Week 1',s:new Date(2026,9,25),e:new Date(2026,9,31)},
-    {l:'Week 2',s:new Date(2026,10,1),e:new Date(2026,10,7)},
-    {l:'Week 3',s:new Date(2026,10,8),e:new Date(2026,10,14)},
-    {l:'Event Week',s:new Date(2026,10,15),e:new Date(2026,10,21)},
+    {l:'Week 1',s:new Date(2026,10,22),e:new Date(2026,10,28)},
+    {l:'Week 2',s:new Date(2026,10,29),e:new Date(2026,11,5)},
+    {l:'Week 3',s:new Date(2026,11,6),e:new Date(2026,11,12)},
+    {l:'Week 4',s:new Date(2026,11,13),e:new Date(2026,11,19)},
+    {l:'Week 5',s:new Date(2026,11,20),e:new Date(2026,11,28)},
   ]:[
     {l:'Dec 2025',s:new Date(2025,11,1),e:new Date(2025,11,31)},
     {l:'Jan 2026',s:new Date(2026,0,1),e:new Date(2026,0,31)},
