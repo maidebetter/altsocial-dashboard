@@ -1290,8 +1290,13 @@ function parseDate(s){
   if(!s||!s.includes('/'))return null;
   const[m,d]=s.trim().split('/').map(Number);
   if(!m||!d)return null;
-  // Dec dates belong to 2025, everything else to 2026
-  const yr=m===12?2025:2026;
+  // Year is the current year unless the sheet month wraps around far from today
+  // (e.g. sheet says "1/5" in November → next year; sheet says "12/28" in January → prior year)
+  const now=new Date();
+  const curY=now.getFullYear(), curM=now.getMonth()+1;
+  let yr=curY;
+  if(curM-m>6)yr=curY+1;
+  else if(m-curM>6)yr=curY-1;
   return new Date(yr,m-1,d);
 }
 
